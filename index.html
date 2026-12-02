@@ -1,47 +1,25 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b08">
+  <meta name="description" content="BIO VPN؛ انتخاب و ثبت درخواست اشتراک اینترنت.">
   <title>BIO VPN | اینترنت آزاد</title>
-  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800;900&display=swap" rel="stylesheet">
-  <style>
-    *{box-sizing:border-box}
-    body{margin:0;background:#070b08;color:#eff8f0;font-family:Vazirmatn,sans-serif}
-    .wrap{width:min(1050px,90%);margin:auto}
-    header{height:85px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #183321}
-    .logo{font-size:25px;font-weight:900;letter-spacing:2px}
-    .logo span,h1 span{color:#73ff91}
-    nav a{color:#9eafa2;text-decoration:none;margin:0 12px;font-size:13px}
-    .hero{min-height:570px;display:flex;align-items:center;justify-content:space-between;gap:40px}
-    .hero-text{max-width:570px}
-    .tag{color:#73ff91;font-size:12px;letter-spacing:2px}
-    h1{font-size:clamp(42px,7vw,72px);line-height:1.35;margin:25px 0}
-    p{color:#9eafa2;line-height:2}
-    .btn{display:inline-block;background:#73ff91;color:#07100a;padding:14px 25px;border-radius:4px;text-decoration:none;font-weight:800;margin-top:20px}
-    .terminal{width:360px;max-width:100%;background:#0d1910;border:1px solid #286039;border-radius:10px;padding:25px;box-shadow:0 0 60px #36ff5914}
-    .terminal small{color:#6e9878}
-    .status{color:#73ff91;margin:25px 0}
-    .code{font-family:monospace;direction:ltr;text-align:left;line-height:2.5;color:#a6d9af}
-    section{padding:75px 0}
-    h2{font-size:34px}
-    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-    .card{background:#0d1710;border:1px solid #24452d;padding:28px;border-radius:8px}
-    .price{font-size:30px;color:#73ff91;font-weight:900;margin:20px 0}
-    .card ul{color:#b5c5b8;line-height:2.5;padding-right:20px}
-    .order{max-width:600px;background:#0d1710;border:1px solid #24452d;padding:25px;border-radius:8px}
-    input,select,textarea{width:100%;padding:14px;margin:9px 0 18px;background:#080f0a;border:1px solid #294a32;color:white;border-radius:4px;font:inherit}
-    label{font-size:13px;color:#b5c5b8}
-    button{border:0;cursor:pointer;font:inherit;width:100%}
-    .notice{font-size:11px;color:#b8a879}
-    footer{border-top:1px solid #183321;padding:25px 0;text-align:center;color:#718778;font-size:12px}
-    @media(max-width:750px){.hero{flex-direction:column;align-items:flex-start;padding:65px 0}.terminal{width:100%}.cards{grid-template-columns:1fr}nav{display:none}h1{font-size:48px}}
-  </style>
+
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
 </head>
 <body>
+
 <header class="wrap">
   <div class="logo">BIO<span>VPN</span></div>
-  <nav><a href="#plans">پلن‌ها</a><a href="#order">ثبت سفارش</a><a href="#about">درباره ما</a></nav>
+  <nav>
+    <a href="#plans">پلن‌ها</a>
+    <a href="#order">ثبت سفارش</a>
+    <a href="#about">درباره ما</a>
+  </nav>
 </header>
 
 <main>
@@ -52,15 +30,16 @@
     <p>به دنیای BIO VPN خوش اومدی! پلن موردنظرت رو انتخاب کن و درخواستت رو به‌سادگی ثبت کن.</p>
     <a class="btn" href="#plans">مشاهده پلن‌ها ↙</a>
   </div>
+
   <div class="terminal">
     <small>bio@network:~</small>
     <div class="status">● NETWORK READY</div>
     <div class="code">
-      > service: BIO VPN<br>
-      > support: 24/7<br>
-      > plans: available<br>
-      > status: online<br>
-      > initializing... 100%
+      &gt; service: BIO VPN<br>
+      &gt; support: 24/7<br>
+      &gt; plans: available<br>
+      &gt; status: online<br>
+      &gt; initializing... 100%
     </div>
   </div>
 </section>
@@ -68,19 +47,29 @@
 <section id="plans" class="wrap">
   <div class="tag">01 / SUBSCRIPTIONS</div>
   <h2>پلن‌های اشتراک</h2>
+
   <div class="cards">
     <div class="card">
       <small>STARTER / 01</small>
       <h3>اشتراک یک ماهه</h3>
       <div class="price">۱۴۰,۰۰۰ تومان</div>
-      <ul><li>دو کاربر هم‌زمان</li><li>اشتراک ۳۰ روزه</li><li>پشتیبانی</li></ul>
+      <ul>
+        <li>دو کاربر هم‌زمان</li>
+        <li>اشتراک ۳۰ روزه</li>
+        <li>پشتیبانی</li>
+      </ul>
       <a class="btn" href="#order" onclick="selectPlan('یک ماهه')">انتخاب پلن</a>
     </div>
+
     <div class="card">
       <small>ADVANCED / 02</small>
       <h3>اشتراک سه ماهه</h3>
       <div class="price">۴۰۰,۰۰۰ تومان</div>
-      <ul><li>دو کاربر هم‌زمان</li><li>اشتراک ۹۰ روزه</li><li>پشتیبانی</li></ul>
+      <ul>
+        <li>دو کاربر هم‌زمان</li>
+        <li>اشتراک ۹۰ روزه</li>
+        <li>پشتیبانی</li>
+      </ul>
       <a class="btn" href="#order" onclick="selectPlan('سه ماهه')">انتخاب پلن</a>
     </div>
   </div>
@@ -89,41 +78,35 @@
 <section class="wrap" id="order">
   <div class="tag">02 / PLACE AN ORDER</div>
   <h2>ثبت درخواست خرید</h2>
+
   <form class="order" id="orderForm">
-    <label>نام شما</label>
-    <input name="name" required placeholder="نام خود را وارد کنید">
-    <label>آیدی تلگرام یا راه ارتباطی</label>
-    <input name="contact" required placeholder="راه ارتباطی">
-    <label>انتخاب پلن</label>
+    <label for="customer-name">نام شما</label>
+    <input id="customer-name" name="name" required placeholder="نام خود را وارد کنید">
+
+    <label for="customer-contact">آیدی تلگرام یا راه ارتباطی</label>
+    <input id="customer-contact" name="contact" required placeholder="راه ارتباطی">
+
+    <label for="plan">انتخاب پلن</label>
     <select name="plan" id="plan" required>
       <option value="">انتخاب کنید</option>
       <option>یک ماهه</option>
       <option>سه ماهه</option>
     </select>
-    <label>توضیحات</label>
-    <textarea name="note" rows="3" placeholder="توضیحات اختیاری"></textarea>
+
+    <label for="note">توضیحات</label>
+    <textarea id="note" name="note" rows="3" placeholder="توضیحات اختیاری"></textarea>
+
     <button class="btn" type="submit">ثبت درخواست</button>
-    <p id="message"></p>
-    <p class="notice">این نسخه آزمایشی است و اطلاعات فقط در مرورگر خودت ذخیره می‌شود؛ سفارش به مدیر ارسال نمی‌شود.</p>
+    <p id="message" aria-live="polite"></p>
+
+    <p class="notice">
+      این نسخه آزمایشی است و اطلاعات فقط در مرورگر خودت ذخیره می‌شود؛ سفارش به مدیر ارسال نمی‌شود.
+    </p>
   </form>
 </section>
 </main>
 
 <footer>BIO VPN © 2026 — ALL RIGHTS RESERVED</footer>
 
-<script>
-function selectPlan(value){
-  document.getElementById('plan').value=value;
-}
-document.getElementById('orderForm').addEventListener('submit',function(e){
-  e.preventDefault();
-  const data=Object.fromEntries(new FormData(this).entries());
-  const orders=JSON.parse(localStorage.getItem('bioOrders')||'[]');
-  orders.unshift({...data,id:Date.now(),date:new Date().toLocaleString('fa-IR')});
-  localStorage.setItem('bioOrders',JSON.stringify(orders));
-  document.getElementById('message').textContent='درخواست در این مرورگر ذخیره شد.';
-  this.reset();
-});
-</script>
 </body>
 </html>
